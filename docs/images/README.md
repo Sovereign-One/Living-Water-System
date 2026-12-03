@@ -18,7 +18,9 @@ This concept preceded and informed the later helical water-elevator configuratio
 
 The Trompe Protocol remains part of the Living Water System architecture and is documented in the root README and architecture documents.
 
-The original historical sketch is not included in the current place-agnostic image set.
+**File:** `02_stage2_trompe_protocol.jpeg`
+
+The original handwritten sketch is retained unchanged as an authorized exception to the place-agnostic image set. Its geographic references document historical technical precedents, not project outreach or deployment locations.
 
 ## 03 — Desert Whale Pump Station
 
